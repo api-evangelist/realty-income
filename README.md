@@ -64,17 +64,79 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Fortune 1000 company Realty Income. Public API documentation has not yet been catalogued in the API Evangelist network.
+Realty Income, a Fortune 1000 real estate investment trust, owns and operates commercial properties across the United States and internationally. The company provides a stable monthly dividend and focuses on long-term, net‑lease agreements with high‑quality tenants. Public API documentation is not yet catalogued in the API Evangelist network.
+
+**Areas:** real-estate · investment-trust · commercial-properties · dividend · api-evangelist
 
 ## Realty Income on APIs.io
 
 Everything profiled for Realty Income is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/realty-income/](https://apis.io/providers/realty-income/)** — or go straight to one of the APIs or properties below.
 
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Realty Income Domain Security](https://apis.io/security/realty-income/realty-income-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.realtyincome.com)
+- [Terms of service](https://www.realtyincome.com/terms-use)
+- [Privacy policy](https://www.realtyincome.com/privacy-policy)
+
 ## API Evangelist rating
 
-**Unrated** — no public website could be reached for this company, so there was almost nothing to measure and nothing a reader could check.
+**Kin Score 0.2** — minimal · rubric 0.30.0 · scored 2026-12-05
 
-This is not a score of zero. No rating is published for this company. If that is wrong because something public exists that we missed, say so on this repository or email [info@apievangelist.com](mailto:info@apievangelist.com) and it will be re-run — free, and no justification needed.
+| Facet | Score |
+|---|---|
+| Discoverability | 25.0 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 0.0 |
+
+**Agent readiness 0.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/realty-income/](https://apis.io/providers/realty-income/).
 
 ## How this profile is made
 
